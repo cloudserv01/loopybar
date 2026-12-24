@@ -1,0 +1,25 @@
+{
+  "preset": "indx-orange",
+  "fill": "auto",
+  "text": "#D2D1CC",
+  "texture": "scales",
+  "edges": "top",
+  "animate": true,
+  "wave": true,
+  "darkTaskbar": true,
+  "timeFormat": "h:mm tt",
+  "dateFormat": "MM/dd/yy",
+  "weather": {
+    "enabled": true,
+    "city": "",
+    "units": "fahrenheit"
+  },
+  "presets": {
+    "indx-orange": { "main": "#FF6A13", "glow": "#FF9E44" },
+    "cyber-cyan": { "main": "#00B8F0", "glow": "#7AE8FF" },
+    "matrix-green": { "main": "#1FCF4A", "glow": "#8CFF9E" },
+    "crimson-pulse": { "main": "#E0152F", "glow": "#FF5A6B" },
+    "ultra-purple": { "main": "#9B4DFF", "glow": "#C79BFF" },
+    "mono-silver": { "main": "#B9B9BE", "glow": "#F2F2F2" }
+  }
+}
